@@ -1,1 +1,1 @@
-x
+# Comunicação com o aplicativo
