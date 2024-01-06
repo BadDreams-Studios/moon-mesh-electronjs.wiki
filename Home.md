@@ -37,7 +37,7 @@ Tendo atualizado os dados e também a versão do aplicativo, o mesmo passará a 
 O Moon vai utilizar basicamente o conceito de CRDTs para trocar informação entre os nós e agregar essas informações resolvendo eventuais conflitos. Algumas diretivas devem ser consideradas, segue abaixo:
 
 1. Exceto em atualização de versão é que as operações de alteração de estrutura do banco de dados podem ser realizadas.
-2. O aplicativo pode enviar ações aninhadas (ação dentro de ação), onde o Moon vai avaliar se as ações inferiores (ultimas da lista) são bem sucedidas e repetir o processo para as transações superiores até chegar a raiz. Caso qualquer uma delas não seja bem sucedia a ação raiz é descartada).
+2. O aplicativo pode enviar ações aninhadas (ação dentro de ação), onde o Moon vai avaliar se as ações inferiores (ultimas da lista) são bem sucedidas e repetir o processo para as transações superiores até chegar a raiz. Caso qualquer uma delas não seja bem sucedia toda hierarquia é descartada.
 2. O Moon vai solicitar para própria aplicação executar as ações, pois a Moon não armazena nenhuma regra de negocio da aplicação, apenas o armazenamento de dados confirmados e também irá transmitir a ação para outros nós executarem.
 3. A ação ação executada não implica que ela é valida, a mesma somente é considerada valida determinada regra do nó [a ser determinado como será]. Haverá formas de cada aplicativo colaborar com a priorização da regra.
 
