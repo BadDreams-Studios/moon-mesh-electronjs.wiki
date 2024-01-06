@@ -3,7 +3,7 @@ O Moon será para os aplicativos como se fosse um servidor centralizado, onde ca
 
 Considere as nomenclaturas:
 1) Nó: Cada Instalação do Moon Mash
-2) Aplicativo: Programa usado pelo usuário final (ou serviço que se comunica com o Nó
+2) Aplicativo: Programa usado pelo usuário final (ou serviço que se comunica com o Nó)
 3) Rollback: Retorno de script do banco de dados da versão atual para versão anterior
 4) CRDT: [Conflict-free replicated data type](https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type), ou seja, forma de representar alterações em dados de forma que sejam mescláveis ou incrementais, em redes distribuídas e sem a necessidade de resolução de conflitos, com algumas poucas exceções.
 
