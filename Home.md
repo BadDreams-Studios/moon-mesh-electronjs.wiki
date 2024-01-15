@@ -1,8 +1,8 @@
 # Moon Servidor Distribuído
 O Moon será para os aplicativos como se fosse um servidor centralizado, onde cada aplicativo deve enviar requisições para o servidor e estas por sua vez terão as regras validadas. Conforme o servidor receba essas requisições irá passar por um processo de validação, enviando ao aplicativo e obtendo um retorno, que quando concluído irá efetivar a transação enviando ao aplicativo a confirmação e persistindo no banco de dados.
 
-Considere as nomenclaturas:
-1) Nó: Cada Instalação do Moon Mash
+**Considere as nomenclaturas:**
+1) Nó: Cada Instalação do Moon Mesh
 2) Aplicativo: Programa usado pelo usuário final (ou serviço que se comunica com o Nó)
 3) Rollback: Retorno de script do banco de dados da versão atual para versão anterior
 4) CRDT: [Conflict-free replicated data type](https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type), ou seja, forma de representar alterações em dados de forma que sejam mescláveis ou incrementais, em redes distribuídas e sem a necessidade de resolução de conflitos, com algumas poucas exceções.
